@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Net.Practicas.Personas.Api", "Net.Practicas.Personas.Api\Net.Practicas.Personas.Api.csproj", "{9C0F4ED8-37CF-41FC-ADB6-63C2037B82EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Net.Practicas.Personas.Domain", "Net.Practicas.Personas.Domain\Net.Practicas.Personas.Domain.csproj", "{306F86A8-014A-4512-A453-D5FF70479822}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Net.Practicas.Personas.Application", "Net.Practicas.Personas.Application\Net.Practicas.Personas.Application.csproj", "{98ED5B56-99C9-4F7A-B8C8-3EF345EFB690}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Net.Practicas.Personas.Infraestructure", "Net.Practicas.Personas.Infraestructure\Net.Practicas.Personas.Infraestructure.csproj", "{8E183C18-A0EF-4020-8160-615591994C96}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{8DE973C5-360B-4113-BC17-BD8CAFD91E1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Net.Practicas.Personas.Api.Tests", "Net.Practicas.Personas.Api.Tests\Net.Practicas.Personas.Api.Tests.csproj", "{743A9858-DB9C-4587-A61E-ABAA85D79D91}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9C0F4ED8-37CF-41FC-ADB6-63C2037B82EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C0F4ED8-37CF-41FC-ADB6-63C2037B82EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C0F4ED8-37CF-41FC-ADB6-63C2037B82EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C0F4ED8-37CF-41FC-ADB6-63C2037B82EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{306F86A8-014A-4512-A453-D5FF70479822}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{306F86A8-014A-4512-A453-D5FF70479822}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{306F86A8-014A-4512-A453-D5FF70479822}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{306F86A8-014A-4512-A453-D5FF70479822}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98ED5B56-99C9-4F7A-B8C8-3EF345EFB690}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98ED5B56-99C9-4F7A-B8C8-3EF345EFB690}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98ED5B56-99C9-4F7A-B8C8-3EF345EFB690}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98ED5B56-99C9-4F7A-B8C8-3EF345EFB690}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E183C18-A0EF-4020-8160-615591994C96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E183C18-A0EF-4020-8160-615591994C96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E183C18-A0EF-4020-8160-615591994C96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E183C18-A0EF-4020-8160-615591994C96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{743A9858-DB9C-4587-A61E-ABAA85D79D91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{743A9858-DB9C-4587-A61E-ABAA85D79D91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{743A9858-DB9C-4587-A61E-ABAA85D79D91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{743A9858-DB9C-4587-A61E-ABAA85D79D91}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9C0F4ED8-37CF-41FC-ADB6-63C2037B82EC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{306F86A8-014A-4512-A453-D5FF70479822} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{98ED5B56-99C9-4F7A-B8C8-3EF345EFB690} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8E183C18-A0EF-4020-8160-615591994C96} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{743A9858-DB9C-4587-A61E-ABAA85D79D91} = {8DE973C5-360B-4113-BC17-BD8CAFD91E1C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD553D2A-18E6-46E8-ACE2-04A3AE84E418}
+	EndGlobalSection
+EndGlobal
