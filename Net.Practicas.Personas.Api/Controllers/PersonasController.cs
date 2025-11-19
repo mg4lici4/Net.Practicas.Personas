@@ -7,7 +7,7 @@ using Net.Practicas.Personas.Application.Features.Persona.Queries;
 namespace Net.Practicas.Personas.Api.Controllers
 {
     [ApiController]
-    [Route("practicas/v1/[controller]")]
+    [Route("v1/practicas/[controller]")]
     public class PersonasController : ControllerBase
     {
         private readonly IMediator _mediator;
